@@ -4,7 +4,9 @@
 
 body {
   margin: 0;
+  background: #f3f6fa;
   color: #17263d;
+  font: 16px system-ui, Arial, sans-serif;
 }
 
 .container {
@@ -32,6 +34,7 @@ h2 {
 }
 
 .eyebrow {
+  font-size: 0.75rem;
   color: #303599;
   font-weight: 700;
   letter-spacing: 0.1em;
